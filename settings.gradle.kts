@@ -1,0 +1,9 @@
+settings.gradle.kts
+gradle.properties
+build.gradle.kts
+app/build.gradle.kts
+app/src/main/java/com/jarvis/ultra/MainActivity.kt
+app/src/main/AndroidManifest.xml
+app/src/main/java/com/jarvis/ultra
+app/src/main/res/xml/accessibility_service_config.xml
+.github/workflows/android.yml
